@@ -1,5 +1,5 @@
 name=vivaldi
-version=8.3.4191.44
+version=8.3.4191.52
 release=1
 summary="An advanced browser made with the power user in mind"
 group="Networking/WWW"
@@ -25,7 +25,7 @@ sources=(
 )
 
 checksums=(
-	sha256:a34e21fa0abee2d5a9b48bf4e9fced537d329e7dc6de2315c9f1e85d74aade97
+	sha256:8bf64af40db641342c71940809f787b8066d1d4294103dae4f4a9a44ca655c99
 )
 
 auto_reqprov_method=dirty
