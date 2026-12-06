@@ -1,7 +1,7 @@
 sfe_249_new_extractor=1
 
 name=google-earth-pro
-version=7.3.7.1155
+version=7.3.7.1463
 release=1
 summary="Virtual globe"
 group="Sciences/Geosciences"
@@ -29,7 +29,7 @@ sources=(
 )
 
 checksums=(
-	sha256:c51479a58ca200eb43f92f0abb691afe18229d163bbf7035b1a7964e7833accb
+	sha256:81ed408f3c4d30b991faab8fa4ab0063e5328e8bb189cfd79211f7e5bed35930
 )
 
 auto_reqprov_method=dirty
