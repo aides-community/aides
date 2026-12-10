@@ -1,5 +1,5 @@
 name=max
-_upstream_version=26.43.0.85135
+_upstream_version=26.44.0.85882
 version=${_upstream_version%.*}
 release=1
 summary="Russian messenger released by VK"
@@ -17,7 +17,7 @@ sources=(
 )
 
 checksums=(
-	sha256:4f561836580c0b6df0f7870ebaf83b0cc4be7c82b73fbacea40f96ad6318e827
+	sha256:d231a1af647247635b211ac32583bab2cd1df7f09ee60911424fab83ea7a414f
 )
 
 auto_reqprov_method=dirty
