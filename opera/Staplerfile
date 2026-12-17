@@ -1,5 +1,5 @@
 name=opera
-version=142.0.6098.32
+version=142.0.6098.45
 release=1
 summary="A fast and secure web browser"
 group="Networking/WWW"
@@ -21,7 +21,7 @@ sources=(
 )
 
 checksums=(
-	sha256:b10c400dac0e4d65789299a9df14b47231af5881e14838c325e2648ed47e245e
+	sha256:313fd64c41831f345ed6f19bcc1913de18c97676cde9b08ded9a5d1e9c5511a1
 )
 
 auto_reqprov_method=dirty
