@@ -1,6 +1,6 @@
 name=brscan4
 version=0.4.11_1
-release=1
+release=2
 summary="SANE drivers from Brother for compatible models"
 group="System/Configuration/Printing"
 desc="$summary."
@@ -46,7 +46,6 @@ deps=(
 )
 
 prepare() {
-	rpm2cpio $name-$version.amd64.rpm | cpio -idm
 	chmod +x ./mk-udev-hwdb
 	./mk-udev-hwdb opt/brother/scanner/brscan4/{Brsane4.ini,models4/*.ini} >hwdb
 }
