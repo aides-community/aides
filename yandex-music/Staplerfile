@@ -1,5 +1,5 @@
 name=yandex-music
-version=5.132.0
+version=5.133.2
 release=1
 summary='Linux client for Yandex Music'
 summary_ru='Linux-клиент для Яндекс Музыки'
@@ -26,7 +26,7 @@ sources=(
 )
 
 checksums=(
-	sha256:a7f876af32cdae6fb0b49ae9efec0bd99b0b869215f3f29945fe98168a8f9751
+	sha256:5e26fe32548eb3f111fffe52b5612bf72cfab42b79eaec5988c8298bbe7e77af
 	sha256:6ffc89c0ecda4f2fd901ba949d2c7f812db64f73d154b3018f5764918b6ee5b2
 )
 
