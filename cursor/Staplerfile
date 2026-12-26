@@ -1,7 +1,7 @@
 sfe_249_new_extractor=1
 
 name=cursor
-version=3.33.23
+version=3.36.4
 release=1
 summary="The AI Code Editor"
 group="Development/Tools"
@@ -19,7 +19,7 @@ nonfree_url="https://cursor.com/terms-of-service"
 provides=()
 conflicts=()
 
-_commit=2e11a4762cfadb754c867325465bb36973a214ed
+_commit=5bc9968f8fd296fb222e9752a5194c9ae05aa76c
 
 sources_amd64=(
 	"https://downloads.cursor.com/production/${_commit}/linux/x64/rpm/x86_64/cursor-${version}.el8.x86_64.rpm?~name=${name}.rpm"
@@ -30,11 +30,11 @@ sources_arm64=(
 )
 
 checksums_amd64=(
-	sha256:6cb12d83e7399be01500a49e3fec7db523b569855419f34875051f29339b1961
+	sha256:60a062935d84730775b651865c0a9b2a3b8f3d5b0d272731c008b0f9606dd5bc
 )
 
 checksums_arm64=(
-	sha256:8da6c1654928c316de66adf1d90d1c53123551a0100074f7bbdf9059bd6d75d9
+	sha256:a355fe899db511378b153f3831d4b628dadf95dd322995c53da41b8a5f9fa75e
 )
 
 deps=(
